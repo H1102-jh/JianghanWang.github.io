@@ -1515,3 +1515,19 @@ footer {
     transition: none;
   }
 }
+
+.cv-row { grid-template-columns: minmax(120px, 22%) minmax(0, 1fr); }
+.cv-note { font-size: .85rem; color: var(--muted); }
+.profile-heading h1 { margin-top: 0; }
+
+@media (max-width: 800px) {
+  .nav-shell { height: auto; padding: 8px 0; display: block; }
+  .nav-links { position: static; display: flex; flex-direction: row; align-items: center; overflow-x: auto; gap: 18px; padding: 0; border: 0; }
+  .profile-sidebar { display: block; }
+  .content-section { scroll-margin-top: 6rem; }
+}
+
+@media (max-width: 600px) {
+  .cv-row { display: block; }
+  .cv-row .timeline-date { margin-bottom: .35rem; }
+}

@@ -1,0 +1,59 @@
+export const papers = [
+  {
+    title: "GLARE: Generalizable Large-scale Analog Sizing via Reinforcement Learning with Covariance-Guided Exploration",
+    authors: "H. Jiang*, Z. Wang*, H. Wu, X. Long, J. Liang, J. Wang, J. Wang, Z. Ouyang, W. An, J. Jiang, and W. Zhang",
+    status: "Accepted · ASP-DAC 2027",
+  },
+  {
+    title: "NetlistBench: Evaluating LLM Reliability in SPICE Netlist Recognition and Manipulation",
+    authors: "J. Ma, J. Wang, Y. Ma, Z. Zhuang, and X. Liu",
+    status: "Accepted · MLCAD 2026",
+    url: "https://arxiv.org/abs/2608.12197",
+  },
+  {
+    title: "StageLink: Loss-Aware LLM-Guided Topology Search for Broadband Millimeter-Wave Amplifier Interstage Matching",
+    authors: "J. Ma, J. Li, X. Guan, J. Wang, Y. Ma, and X. Liu",
+    status: "Submitted · ISCAS 2027",
+  },
+  {
+    title: "Act or Ask: Learning the Autonomy Frontier for Embodied Deliberation",
+    authors: "J. Wang*, R. Ke*, R. Gao*, J. Shi*, T. Zhang, B. Xie, B. Zhou, et al.",
+    status: "Submitted · CVPR 2027",
+  },
+  {
+    title: "Beyond Grasp Feasibility: Learning Execution-Complementary Grasp Sets",
+    authors: "R. Ke*, R. Gao*, J. Shi*, J. Wang*, T. Zhang, B. Xie, B. Zhou, et al.",
+    status: "Submitted · CVPR 2027",
+  },
+  {
+    title: "Act to Enable: Learning Structured Action Programs from Visual Goals",
+    authors: "J. Shi*, R. Ke*, R. Gao*, J. Wang*, T. Zhang, B. Xie, B. Zhou, et al.",
+    status: "Submitted · CVPR 2027",
+  },
+  {
+    title: "Measure or Guess: Probing the Geometry-to-Decision Bottleneck in Vision-Language Models",
+    authors: "R. Ke*, R. Gao*, J. Shi*, J. Wang*, T. Zhang, B. Xie, Z. Zhou, et al.",
+    status: "Submitted · CVPR 2027",
+  },
+];
+
+export const research = [
+  {
+    date: "Jul. 2026 – present",
+    title: "Autonomous execution and policy handoffs in embodied agents",
+    role: "Research Assistant · The Chinese University of Hong Kong · Prof. James Cheng",
+    summary: "I led the development of a selector that determines when a robot should act autonomously and when it should hand control back to a vision-language-action policy. In replay experiments on 40 held-out trajectories across 20 RoboTwin 2.0 tasks, the method yielded estimated time savings of 30.79% on average across tasks.",
+  },
+  {
+    date: "Jan. – Jul. 2026",
+    title: "Language models for SPICE netlists and RF circuit design",
+    role: "Research Assistant · SUSTech · Prof. Xiaoguang Liu",
+    summary: "I helped evaluate six language models on SPICE netlist edits for NetlistBench. For StageLink, I benchmarked searches for amplifier matching networks across three frequency bands.",
+  },
+  {
+    date: "Nov. 2025 – Jan. 2026",
+    title: "Reinforcement learning for analog circuit sizing",
+    role: "Project Contributor · Prof. Junmin Jiang (SUSTech) and Prof. Wei Zhang (HKUST)",
+    summary: "I set up optimization baselines for GLARE and compared convergence over five random seeds using Cadence Spectre. The evaluation covered two low-dropout regulators and a comparator with 69 to 149 design parameters.",
+  },
+];

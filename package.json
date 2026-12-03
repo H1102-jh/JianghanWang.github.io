@@ -1,12 +1,11 @@
 {
-  "name": "kyliansu-github-pages",
+  "name": "jianghan-wang-homepage",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack",
-    "lint:content": "python scripts/validate_site.py"
+    "build": "next build --webpack"
   },
   "dependencies": {
     "next": "^16.0.0",
