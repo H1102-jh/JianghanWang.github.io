@@ -77,7 +77,7 @@ export default function Home() {
             <h2>Education</h2>
             <div className="section-card">
               <Entry logos={[logos.sustech]} date="Aug. 2023 – Jun. 2027 (expected)" title="Southern University of Science and Technology" role="B.Eng. in Microelectronics Science and Engineering">
-                Coursework includes analog and digital IC design, VLSI technology, semiconductor device physics, and IC layout design.
+                School of Microelectronics
               </Entry>
             </div>
           </section>
