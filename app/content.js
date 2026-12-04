@@ -33,8 +33,8 @@ export const football = {
       honors: [
         "2023 Freshman Cup — Champion · 4 appearances · 1 goal",
         "2024 College Cup — Champion · 4 appearances · 1 goal",
-        "2025 College Cup — Champion · 4 appearances · Most Valuable Player",
         "2025 Freshman Cup — Runner-up · 3 appearances",
+        "2025 College Cup — Champion · 4 appearances · Most Valuable Player",
         "2026 Freshman Cup — Champion · 3 appearances · 1 goal",
         "2026 College Cup — Champion · 4 appearances",
       ],
