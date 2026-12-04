@@ -87,21 +87,21 @@ export const research = [
     title: "The Chinese University of Hong Kong",
     logo: logos.cuhk,
     role: "Research Assistant · Department of Computer Science and Engineering",
-    summary: "Working under the supervision of Prof. James Cheng on policy handoffs in embodied agents. I led the development of a method that uses visual subgoals to decide when to return control to a vision-language-action policy. In replay tests on 40 held-out trajectories, estimated time savings averaged 30.79% across 20 RoboTwin tasks. This work led to Act or Ask, a joint first-author paper submitted to CVPR 2027.",
+    summary: "Working under the supervision of Prof. James Cheng on policy handoffs in embodied agents. I led the development of a method that uses visual subgoals to decide when to return control to a vision-language-action policy. This work led to Act or Ask, a joint first-author paper submitted to CVPR 2027.",
   },
   {
     date: "Jan. – Jul. 2026",
     title: "Southern University of Science and Technology",
     logo: logos.sustech,
     role: "Research Assistant · SPICE Netlist Analysis and RF Circuit Design",
-    summary: "Worked with Prof. Xiaoguang Liu on language models for SPICE netlist editing and RF amplifier design. For NetlistBench (accepted at MLCAD 2026), I helped benchmark six models on 1,542 netlist edits. For StageLink (submitted to ISCAS 2027), I evaluated interstage matching networks across three frequency bands.",
+    summary: "Working under the supervision of Prof. Xiaoguang Liu on language models for SPICE netlist editing and RF amplifier design. For NetlistBench (accepted at MLCAD 2026), I helped benchmark six models on 1,542 netlist edits. For StageLink (submitted to ISCAS 2027), I evaluated interstage matching networks across three frequency bands.",
   },
   {
     date: "Nov. 2025 – Jan. 2026",
     title: "Southern University of Science and Technology",
     logo: logos.sustech,
     role: "Project Contributor · Analog Circuit Sizing",
-    summary: "Worked with Prof. Junmin Jiang (SUSTech) and Prof. Wei Zhang (HKUST) on reinforcement learning for analog circuit sizing. I implemented optimization baselines in Cadence Spectre and compared convergence on two low-dropout regulators and a comparator across five random seeds. This work contributed to GLARE, our paper accepted at ASP-DAC 2027.",
+    summary: "Working under the supervision of Prof. Junmin Jiang (SUSTech) and Prof. Wei Zhang (HKUST) on reinforcement learning for analog circuit sizing. I implemented optimization baselines in Cadence Spectre and compared convergence on two low-dropout regulators and a comparator across five random seeds. This work contributed to GLARE, our paper accepted at ASP-DAC 2027.",
   },
 ];
 
