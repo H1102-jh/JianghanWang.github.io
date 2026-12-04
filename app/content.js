@@ -114,7 +114,7 @@ export const internship = {
   logos: [logos.knowin],
   role: "Artificial Intelligence Researcher · Algorithm Intern",
   detailLink: { name: "KNOWIN AI", url: "https://knowinai.com/" },
-  summary: "Working closely with Dr. Ruize Gao on skill-based grasp planning for robotic manipulation. I led the redesign of our DoF architecture to give 11 grasping experts a common interface and shared geometry routines while preserving each expert’s contact constraints. I also contribute to KnowinBrain post-training by organizing capability- and task-indexed data, supporting SFT, preference optimization, distillation, and evaluation.",
+  summary: "Working closely with Dr. Ruize Gao on skill-based grasp planning for robotic manipulation. I led the redesign of our DoF architecture to give multiple grasping experts a common interface and shared geometry routines while preserving each expert’s contact constraints. I also contribute to KnowinBrain post-training by organizing capability- and task-indexed data, supporting SFT, preference optimization, distillation, and evaluation.",
 };
 
 export const awards = [
