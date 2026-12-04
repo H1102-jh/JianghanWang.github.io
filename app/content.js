@@ -90,6 +90,13 @@ export const research = [
     summary: "I led the development of a selector that determines when a robot should act autonomously and when it should hand control back to a vision-language-action policy. In replay experiments on 40 held-out trajectories across 20 RoboTwin 2.0 tasks, the method yielded estimated time savings of 30.79% on average across tasks.",
   },
   {
+    date: "May 2026 – present",
+    title: "Shenzhen Knowin Intelligence Co., Ltd.",
+    logo: logos.knowin,
+    role: "Artificial Intelligence Researcher (Algorithm Intern)",
+    summary: "I developed methods for generating grasps that cover more executable robot configurations and for planning temporary moves during object rearrangement. I also tested grasping and placement on physical robots and investigated how answer choices affect spatial reasoning in vision-language models.",
+  },
+  {
     date: "Jan. – Jul. 2026",
     title: "Language models for SPICE netlists and RF circuit design",
     logo: logos.sustech,
@@ -103,4 +110,10 @@ export const research = [
     role: "Project Contributor · Prof. Junmin Jiang (SUSTech) and Prof. Wei Zhang (HKUST)",
     summary: "I set up optimization baselines for GLARE and compared convergence over five random seeds using Cadence Spectre. The evaluation covered two low-dropout regulators and a comparator with 69 to 149 design parameters.",
   },
+];
+
+export const awards = [
+  { years: "2024, 2026", title: "First-Class Scholarship" },
+  { years: "2025", title: "Second-Class Scholarship" },
+  { years: "2024, 2025, 2026", title: "Outstanding Student" },
 ];

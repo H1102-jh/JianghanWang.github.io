@@ -1,19 +1,17 @@
-import { football, logos, papers, research } from "./content";
+import { awards, football, logos, papers, research } from "./content";
 
 const sections = [
   ["publications", "Papers"],
   ["education", "Education"],
   ["research", "Research"],
-  ["industry", "Internship"],
-  ["projects", "Projects"],
   ["awards", "Awards"],
   ["football", "Football"],
 ];
 
 function Entry({ date, title, role, logo, children }) {
   return (
-    <article className={logo ? "timeline-row" : "timeline-row cv-row"}>
-      {logo && <div className="institution-logo"><img src={logo} alt="" loading="lazy" /></div>}
+    <article className="timeline-row">
+      <div className="institution-logo"><img src={logo} alt="" loading="lazy" /></div>
       <div className="timeline-date">{date}</div>
       <div className="timeline-content">
         <h3>{title}</h3>
@@ -81,31 +79,18 @@ export default function Home() {
               {research.map(item => <Entry key={item.title} {...item}>{item.summary}</Entry>)}
             </div>
           </section>
-          <section className="content-section" id="industry">
-            <h2>Internship</h2>
-            <div className="section-card">
-              <Entry logo={logos.knowin} date="May 2026 – present" title="Shenzhen Knowin Intelligence Co., Ltd." role="Artificial Intelligence Researcher (Algorithm Intern)">
-                I developed methods for generating grasps that cover more executable robot configurations and for planning temporary moves during object rearrangement. I also tested grasping and placement on physical robots and investigated how answer choices affect spatial reasoning in vision-language models.
-              </Entry>
-            </div>
-          </section>
-          <section className="content-section" id="projects">
-            <h2>Course Projects</h2>
-            <div className="section-card">
-              <Entry date="Spring 2026" title="6×6-bit unsigned array multiplier" role="Team Leader · 180 nm CMOS">
-                I designed pass-transistor adder cells and their layouts and routed part of the array. The multiplier had a mean post-layout delay of 1.994 ns across four test vectors.
-              </Entry>
-              <Entry date="Fall 2025" title="Two-stage operational amplifier" role="Team Leader · 180 nm CMOS">
-                I designed a Miller-compensated amplifier using gm/Id sizing. Simulations at 1.8 V with a 1 pF load yielded 61.78 dB open-loop gain and a 61.85° phase margin.
-              </Entry>
-            </div>
-          </section>
           <section className="content-section" id="awards">
-            <h2>Honors &amp; Awards</h2>
-            <div className="section-card">
-              <Entry date="2024, 2026" title="First-Class Scholarship" role="SUSTech" />
-              <Entry date="2025" title="Second-Class Scholarship" role="SUSTech" />
-              <Entry date="2024, 2025, 2026" title="Outstanding Student" role="SUSTech" />
+            <h2>Awards</h2>
+            <div className="section-card award-list">
+              {awards.map(award => (
+                <article className="award-row" key={award.title}>
+                  <span>{award.years}</span>
+                  <div>
+                    <h3>{award.title}</h3>
+                    <p>SUSTech</p>
+                  </div>
+                </article>
+              ))}
             </div>
           </section>
           <section className="content-section" id="football">
