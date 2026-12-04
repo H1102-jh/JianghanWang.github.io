@@ -9,15 +9,22 @@ const sections = [
   ["football", "Football"],
 ];
 
-function Entry({ date, title, role, logo, children }) {
+function Entry({ date, title, role, logos, advisor, children }) {
   return (
     <article className="timeline-row">
-      <div className="institution-logo"><img src={logo} alt="" loading="lazy" /></div>
+      <div className={logos.length > 1 ? "institution-logo logo-pair" : "institution-logo"}>
+        {logos.map(src => <img key={src} src={src} alt="" loading="lazy" />)}
+      </div>
       <div className="timeline-date">{date}</div>
       <div className="timeline-content">
         <h3>{title}</h3>
         {role && <p className="timeline-role">{role}</p>}
         {children && <p>{children}</p>}
+        {advisor && (
+          <a className="detail-link" href={advisor.url} target="_blank" rel="noreferrer">
+            {advisor.name} <span aria-hidden="true">↗</span>
+          </a>
+        )}
       </div>
     </article>
   );
@@ -69,7 +76,7 @@ export default function Home() {
           <section className="content-section" id="education">
             <h2>Education</h2>
             <div className="section-card">
-              <Entry logo={logos.sustech} date="Aug. 2023 – Jun. 2027 (expected)" title="Southern University of Science and Technology" role="B.Eng. in Microelectronics Science and Engineering">
+              <Entry logos={[logos.sustech]} date="Aug. 2023 – Jun. 2027 (expected)" title="Southern University of Science and Technology" role="B.Eng. in Microelectronics Science and Engineering">
                 Coursework includes analog and digital IC design, VLSI technology, semiconductor device physics, and IC layout design.
               </Entry>
             </div>
