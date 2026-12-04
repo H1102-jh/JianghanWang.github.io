@@ -1,9 +1,10 @@
-import { awards, football, logos, papers, research } from "./content";
+import { awards, football, internship, logos, papers, research } from "./content";
 
 const sections = [
   ["publications", "Papers"],
   ["education", "Education"],
   ["research", "Research"],
+  ["industry", "Internship"],
   ["awards", "Awards"],
   ["football", "Football"],
 ];
@@ -76,7 +77,13 @@ export default function Home() {
           <section className="content-section" id="research">
             <h2>Research Experience</h2>
             <div className="section-card">
-              {research.map(item => <Entry key={item.title} {...item}>{item.summary}</Entry>)}
+              {research.map(item => <Entry key={item.date} {...item}>{item.summary}</Entry>)}
+            </div>
+          </section>
+          <section className="content-section" id="industry">
+            <h2>Internship Experience</h2>
+            <div className="section-card">
+              <Entry {...internship}>{internship.summary}</Entry>
             </div>
           </section>
           <section className="content-section" id="awards">

@@ -84,33 +84,34 @@ export const papers = [
 export const research = [
   {
     date: "Jul. 2026 – present",
-    title: "Autonomous execution and policy handoffs in embodied agents",
+    title: "The Chinese University of Hong Kong",
     logo: logos.cuhk,
-    role: "Research Assistant · The Chinese University of Hong Kong · Prof. James Cheng",
-    summary: "I led the development of a selector that determines when a robot should act autonomously and when it should hand control back to a vision-language-action policy. In replay experiments on 40 held-out trajectories across 20 RoboTwin 2.0 tasks, the method yielded estimated time savings of 30.79% on average across tasks.",
-  },
-  {
-    date: "May 2026 – present",
-    title: "Shenzhen Knowin Intelligence Co., Ltd.",
-    logo: logos.knowin,
-    role: "Artificial Intelligence Researcher (Algorithm Intern)",
-    summary: "I developed methods for generating grasps that cover more executable robot configurations and for planning temporary moves during object rearrangement. I also tested grasping and placement on physical robots and investigated how answer choices affect spatial reasoning in vision-language models.",
+    role: "Research Assistant · Department of Computer Science and Engineering",
+    summary: "Under the supervision of Prof. James Cheng, I study when a robot should keep executing a plan and when it should return control to a vision-language-action policy. I led the development of a selector that uses visual subgoals to choose the handoff point. In replay experiments on 40 held-out trajectories across 20 RoboTwin tasks, we estimated an average time saving of 30.79% across tasks. I am a joint first author of the resulting manuscript, Act or Ask, submitted to CVPR 2027.",
   },
   {
     date: "Jan. – Jul. 2026",
-    title: "Language models for SPICE netlists and RF circuit design",
+    title: "Southern University of Science and Technology",
     logo: logos.sustech,
-    role: "Research Assistant · SUSTech · Prof. Xiaoguang Liu",
-    summary: "I helped evaluate six language models on SPICE netlist edits for NetlistBench. For StageLink, I benchmarked searches for amplifier matching networks across three frequency bands.",
+    role: "Research Assistant · SPICE Netlist Analysis and RF Circuit Design",
+    summary: "Working with Prof. Xiaoguang Liu, I studied how reliably language models edit circuit netlists and how they can guide RF amplifier design. For NetlistBench, I helped evaluate six models on 1,542 SPICE editing cases. For StageLink, I compared methods for finding interstage matching networks across three frequency bands. I co-authored both papers. NetlistBench was accepted at MLCAD 2026, and StageLink was submitted to ISCAS 2027.",
   },
   {
     date: "Nov. 2025 – Jan. 2026",
-    title: "Reinforcement learning for analog circuit sizing",
+    title: "Southern University of Science and Technology",
     logo: logos.sustech,
-    role: "Project Contributor · Prof. Junmin Jiang (SUSTech) and Prof. Wei Zhang (HKUST)",
-    summary: "I set up optimization baselines for GLARE and compared convergence over five random seeds using Cadence Spectre. The evaluation covered two low-dropout regulators and a comparator with 69 to 149 design parameters.",
+    role: "Project Contributor · Analog Circuit Sizing",
+    summary: "Under the guidance of Prof. Junmin Jiang (SUSTech) and Prof. Wei Zhang (HKUST), I evaluated reinforcement learning for analog circuit sizing. I set up optimization baselines in Cadence Spectre and compared how quickly they converged across five random seeds on two low-dropout regulators and a comparator. This work contributed to GLARE, a paper I co-authored that was accepted at ASP-DAC 2027.",
   },
 ];
+
+export const internship = {
+  date: "May 2026 – present",
+  title: "Shenzhen Knowin Intelligence Co., Ltd.",
+  logo: logos.knowin,
+  role: "Artificial Intelligence Researcher · Algorithm Intern",
+  summary: "I develop methods for choosing grasps a robot can execute and planning temporary moves during object rearrangement. I also tested shoe picking and placement on physical robots and studied how answer choices influence spatial reasoning in vision-language models. These projects led to three manuscripts I co-authored: Beyond Grasp Feasibility, Act to Enable, and Measure or Guess. All three were submitted to CVPR 2027.",
+};
 
 export const awards = [
   { years: "2024, 2026", title: "First-Class Scholarship" },
