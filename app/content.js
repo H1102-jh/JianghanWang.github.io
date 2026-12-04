@@ -87,7 +87,7 @@ export const research = [
     date: "Jul. 2026 – present",
     title: "The Chinese University of Hong Kong",
     logos: [logos.cuhk],
-    advisor: { name: "Prof. James Cheng", url: "https://www.cse.cuhk.edu.hk/~jcheng/" },
+    detailLink: { name: "Prof. James Cheng", url: "https://www.cse.cuhk.edu.hk/~jcheng/" },
     role: "Research Assistant · Department of Computer Science and Engineering",
     summary: "Working under the supervision of Prof. James Cheng on policy handoffs in embodied agents. I led the development of a method that uses visual subgoals to decide when to return control to a vision-language-action policy. This work led to Act or Ask, a joint first-author paper submitted to CVPR 2027.",
   },
@@ -95,7 +95,7 @@ export const research = [
     date: "Jan. – Jul. 2026",
     title: "Southern University of Science and Technology",
     logos: [logos.sustech],
-    advisor: { name: "Prof. Xiaoguang Liu", url: "https://www.sustech.edu.cn/en/faculties/liuxiaoguang.html" },
+    detailLink: { name: "Prof. Xiaoguang Liu", url: "https://www.sustech.edu.cn/en/faculties/liuxiaoguang.html" },
     role: "Research Assistant · School of Microelectronics",
     summary: "Working under the supervision of Prof. Xiaoguang Liu on language models for SPICE netlist editing and RF amplifier design. For NetlistBench (accepted at MLCAD 2026), I helped benchmark six models on 1,542 netlist edits. For StageLink (submitted to ISCAS 2027), I evaluated interstage matching networks across three frequency bands.",
   },
@@ -113,7 +113,8 @@ export const internship = {
   title: "Shenzhen Knowin Intelligence Co., Ltd.",
   logos: [logos.knowin],
   role: "Artificial Intelligence Researcher · Algorithm Intern",
-  summary: "I develop methods for choosing grasps a robot can execute and planning temporary moves during object rearrangement. I also tested shoe picking and placement on physical robots and studied how answer choices influence spatial reasoning in vision-language models. These projects led to three manuscripts I co-authored: Beyond Grasp Feasibility, Act to Enable, and Measure or Guess. All three were submitted to CVPR 2027.",
+  detailLink: { name: "KNOWIN AI", url: "https://knowinai.com/" },
+  summary: "Working closely with Dr. Ruize Gao on robotic shoe picking and placement. I develop grasp and placement poses and test them on physical robots. I led the redesign of our skill-based DoF architecture, giving 11 grasping experts a shared interface while preserving their individual contact constraints. I also contribute to KnowinBrain post-training by organizing capability- and task-indexed data, supporting SFT, preference optimization, distillation, and evaluation.",
 };
 
 export const awards = [

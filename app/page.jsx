@@ -9,7 +9,7 @@ const sections = [
   ["football", "Football"],
 ];
 
-function Entry({ date, title, role, logos, advisor, children }) {
+function Entry({ date, title, role, logos, detailLink, children }) {
   return (
     <article className="timeline-row">
       <div className={logos.length > 1 ? "institution-logo logo-pair" : "institution-logo"}>
@@ -20,9 +20,9 @@ function Entry({ date, title, role, logos, advisor, children }) {
         <h3>{title}</h3>
         {role && <p className="timeline-role">{role}</p>}
         {children && <p>{children}</p>}
-        {advisor && (
-          <a className="detail-link" href={advisor.url} target="_blank" rel="noreferrer">
-            {advisor.name} <span aria-hidden="true">↗</span>
+        {detailLink && (
+          <a className="detail-link" href={detailLink.url} target="_blank" rel="noreferrer">
+            {detailLink.name} <span aria-hidden="true">↗</span>
           </a>
         )}
       </div>
