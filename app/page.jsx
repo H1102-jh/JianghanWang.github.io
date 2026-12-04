@@ -47,7 +47,7 @@ export default function Home() {
           <div className="profile-heading">
             <h1>Jianghan Wang</h1>
           </div>
-          <p className="profile-bio">SUSTech undergraduate · KNOWIN AI intern</p>
+          <p className="profile-bio">SUSTech undergraduate<br />KNOWIN AI intern</p>
           <ul className="profile-links">
             <li className="profile-location">Shenzhen, China</li>
             <li><a href="mailto:felixwang1102@163.com">felixwang1102@163.com</a></li>
