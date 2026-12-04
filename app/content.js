@@ -45,40 +45,18 @@ export const football = {
 
 export const papers = [
   {
-    title: "GLARE: Generalizable Large-scale Analog Sizing via Reinforcement Learning with Covariance-Guided Exploration",
-    authors: "H. Jiang*, Z. Wang*, H. Wu, X. Long, J. Liang, J. Wang, J. Wang, Z. Ouyang, W. An, J. Jiang, and W. Zhang",
-    status: "Accepted · ASP-DAC 2027",
+    title: "From Visual Answers to Executable Actions: A Survey of VLM Grounding Interfaces",
+    authors: "Hongli Shen, Jianghan Wang, Binghui Xie, Tan Su, Haoxiang Yang, et al.",
+    status: "Preprint · 2026",
+    source: "Zenodo",
+    url: "https://zenodo.org/records/24534276",
   },
   {
     title: "NetlistBench: Evaluating LLM Reliability in SPICE Netlist Recognition and Manipulation",
-    authors: "J. Ma, J. Wang, Y. Ma, Z. Zhuang, and X. Liu",
+    authors: "Jiarui Ma, Jianghan Wang, Yuheng Ma, Ziyi Zhuang, and Xiaoguang Liu",
     status: "Accepted · MLCAD 2026",
+    source: "arXiv:2608.12197",
     url: "https://arxiv.org/abs/2608.12197",
-  },
-  {
-    title: "StageLink: Loss-Aware LLM-Guided Topology Search for Broadband Millimeter-Wave Amplifier Interstage Matching",
-    authors: "J. Ma, J. Li, X. Guan, J. Wang, Y. Ma, and X. Liu",
-    status: "Submitted · ISCAS 2027",
-  },
-  {
-    title: "Act or Ask: Learning the Autonomy Frontier for Embodied Deliberation",
-    authors: "J. Wang*, R. Ke*, R. Gao*, J. Shi*, T. Zhang, B. Xie, B. Zhou, et al.",
-    status: "Submitted · CVPR 2027",
-  },
-  {
-    title: "Beyond Grasp Feasibility: Learning Execution-Complementary Grasp Sets",
-    authors: "R. Ke*, R. Gao*, J. Shi*, J. Wang*, T. Zhang, B. Xie, B. Zhou, et al.",
-    status: "Submitted · CVPR 2027",
-  },
-  {
-    title: "Act to Enable: Learning Structured Action Programs from Visual Goals",
-    authors: "J. Shi*, R. Ke*, R. Gao*, J. Wang*, T. Zhang, B. Xie, B. Zhou, et al.",
-    status: "Submitted · CVPR 2027",
-  },
-  {
-    title: "Measure or Guess: Probing the Geometry-to-Decision Bottleneck in Vision-Language Models",
-    authors: "R. Ke*, R. Gao*, J. Shi*, J. Wang*, T. Zhang, B. Xie, Z. Zhou, et al.",
-    status: "Submitted · CVPR 2027",
   },
 ];
 

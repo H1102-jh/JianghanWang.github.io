@@ -1,7 +1,7 @@
 import { awards, football, internship, logos, papers, research } from "./content";
 
 const sections = [
-  ["publications", "Papers"],
+  ["publications", "Publications"],
   ["education", "Education"],
   ["research", "Research"],
   ["industry", "Internship"],
@@ -61,14 +61,16 @@ export default function Home() {
             <p>At The Chinese University of Hong Kong, I work with Prof. James Cheng on how robots decide when to act autonomously and when to hand control back to a learned policy. At Shenzhen Knowin Intelligence, I develop and test methods for robotic grasping and placement. My circuit research explores what language models can reliably edit in a SPICE netlist and how learning algorithms can size analog circuits.</p>
           </section>
           <section className="content-section" id="publications">
-            <h2>Publications &amp; Manuscripts</h2>
-            <p className="cv-note">* Equal contribution.</p>
+            <h2>Publications</h2>
             {papers.map(paper => (
               <article className="publication-card publication-card-text-only" key={paper.title}>
                 <div>
                   <span className="venue">{paper.status}</span>
-                  <h3>{paper.url ? <a href={paper.url}>{paper.title}</a> : paper.title}</h3>
+                  <h3><a href={paper.url} target="_blank" rel="noreferrer">{paper.title}</a></h3>
                   <p className="authors">{paper.authors}</p>
+                  <a className="paper-link" href={paper.url} target="_blank" rel="noreferrer">
+                    {paper.source} <span aria-hidden="true">↗</span>
+                  </a>
                 </div>
               </article>
             ))}
