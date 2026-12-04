@@ -109,11 +109,7 @@ export default function Home() {
             </div>
           </section>
           <section className="content-section" id="football">
-            <div className="section-title-row football-title-row">
-              <h2>Football</h2>
-              {football.supporter && <p className="section-title-note">{football.supporter}</p>}
-            </div>
-            {football.note && <p className="cv-note">{football.note}</p>}
+            <h2>Football</h2>
             <div className="football-grid">
               {football.teams.map(team => (
                 <article className="team-card" key={team.name}>
