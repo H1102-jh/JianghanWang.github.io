@@ -7,23 +7,36 @@ export const logos = {
 
 // Replace the sample teams and fill in your own details. Empty fields stay hidden.
 export const football = {
-  note: "Sample teams · personal details to follow",
+  note: "Sample text from KylianSu’s football profile.",
+  supporter: "Manchester City · France national team supporter",
   teams: [
     {
       name: "SUSTech University Football Team",
       logo: logos.sustech,
-      role: "",
-      number: "",
-      summary: "",
-      honors: [],
+      role: "Left winger · 2024 — Present",
+      number: "7",
+      summary: "15 appearances · 10 goals",
+      honors: [
+        "2024 Shenzhen City Tournament — Third Place · 3 goals in 3 matches",
+        "2025 Shenzhen City Tournament — Runner-up · 1 appearance",
+        "2025 Governor's Cup — Round of 16 · 1 goal in 4 matches",
+        "2026 Shenzhen Mengniu Cup — Runner-up · 2 goals in 4 matches",
+        "2026 PHBS Invitational — Champion · 4 goals in 3 matches",
+      ],
     },
     {
       name: "Zhicheng College Football Team",
       logo: logos.zhicheng,
-      role: "",
-      number: "",
-      summary: "",
-      honors: [],
+      role: "Captain · Left winger / Attacking midfielder / Defensive midfielder",
+      number: "10",
+      summary: "17 appearances · 9 goals · 16 wins, 1 draw",
+      honors: [
+        "2023 Freshman Cup — Champion · 2 goals in 4 matches",
+        "2024 College Cup — Champion · 5 goals in 4 matches",
+        "2025 College Cup — Champion · 3 appearances",
+        "2025 Freshman Cup — Runner-up · 1 goal in 2 matches",
+        "2026 College Cup — Champion · 1 goal in 4 matches",
+      ],
     },
   ],
 };
