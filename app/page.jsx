@@ -66,6 +66,7 @@ export default function Home() {
               I am a research assistant at <a href="https://www.cuhk.edu.hk/" target="_blank" rel="noreferrer">The Chinese University of Hong Kong</a>,
               where I work with <a href="https://www.cse.cuhk.edu.hk/~jcheng/" target="_blank" rel="noreferrer">Prof. James Cheng</a> on when robots should hand control back to a vision-language-action policy.
               I am also an algorithm intern at <a href="https://knowinai.com/" target="_blank" rel="noreferrer">KNOWIN AI</a>, working closely with <a href="https://sjtubrian.github.io/index.html" target="_blank" rel="noreferrer">Dr. Ruize Gao</a> on skill-based grasp planning.
+              {" "}Previously, as a research assistant at SUSTech, I worked under the supervision of <a href="https://www.sustech.edu.cn/en/faculties/liuxiaoguang.html" target="_blank" rel="noreferrer">Prof. Xiaoguang Liu</a> on language models for SPICE netlist editing and on RF amplifier design.
             </p>
             <p>
               My research interests span <strong>embodied AI</strong> for robot learning and manipulation
