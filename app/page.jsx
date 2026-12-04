@@ -63,7 +63,7 @@ export default function Home() {
           <section className="content-section" id="publications">
             <h2>Publications</h2>
             {papers.map(paper => (
-              <article className="publication-card" key={paper.title}>
+              <article className={paper.previewType === "figure" ? "publication-card figure-card" : "publication-card"} key={paper.title}>
                 <a className="publication-image" href={paper.url} target="_blank" rel="noreferrer">
                   <img src={paper.preview} alt={paper.previewAlt} loading="lazy" />
                 </a>

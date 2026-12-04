@@ -430,6 +430,22 @@ svg {
   object-fit: contain;
 }
 
+.publication-card.figure-card {
+  align-items: center;
+  padding-block: 14px;
+}
+
+.figure-card .publication-image {
+  min-height: 0;
+  padding: 6px;
+}
+
+.figure-card .publication-image img {
+  height: auto;
+  max-width: 250px;
+  aspect-ratio: 978 / 696;
+}
+
 .venue {
   display: inline-block;
   margin-bottom: 7px;
