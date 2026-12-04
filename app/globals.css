@@ -666,7 +666,7 @@ svg {
 
 .award-row {
   display: grid;
-  grid-template-columns: 70px minmax(0, 1fr);
+  grid-template-columns: max-content minmax(0, 1fr);
   gap: 20px;
   padding: 17px 0;
 }
@@ -676,6 +676,8 @@ svg {
 }
 
 .award-row > span {
+  width: 11ch;
+  font-variant-numeric: tabular-nums;
   color: var(--accent);
   font-size: 0.82rem;
   font-weight: 800;
@@ -1439,7 +1441,6 @@ footer {
   }
 
   .award-row {
-    grid-template-columns: 55px minmax(0, 1fr);
     gap: 12px;
   }
 
