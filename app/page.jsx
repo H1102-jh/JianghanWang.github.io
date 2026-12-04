@@ -65,7 +65,7 @@ export default function Home() {
             {papers.map(paper => (
               <article className="publication-card" key={paper.title}>
                 <a className="publication-image" href={paper.url} target="_blank" rel="noreferrer">
-                  <img src={paper.preview} alt={`First page of ${paper.title}`} loading="lazy" />
+                  <img src={paper.preview} alt={paper.previewAlt} loading="lazy" />
                 </a>
                 <div>
                   <span className="venue">{paper.status}</span>

@@ -50,6 +50,7 @@ export const papers = [
     status: "Preprint · 2026",
     source: "Zenodo",
     preview: "./assets/papers/vlm-grounding-page-1.png",
+    previewAlt: "First page of From Visual Answers to Executable Actions: A Survey of VLM Grounding Interfaces",
     url: "https://zenodo.org/records/24534276",
   },
   {
@@ -57,7 +58,8 @@ export const papers = [
     authors: "Jiarui Ma, Jianghan Wang, Yuheng Ma, Ziyi Zhuang, and Xiaoguang Liu",
     status: "Accepted · MLCAD 2026",
     source: "arXiv:2608.12197",
-    preview: "./assets/papers/netlistbench-page-1.png",
+    preview: "./assets/papers/netlistbench-figure-1.png",
+    previewAlt: "NetlistBench Figure 1: SPICE netlists as a shared representation across LLM-based circuit design workflows",
     url: "https://arxiv.org/abs/2608.12197",
   },
 ];
