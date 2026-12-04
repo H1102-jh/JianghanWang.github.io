@@ -59,13 +59,13 @@ export default function Home() {
             <h2>About Me</h2>
             <p>
               I am an undergraduate majoring in <strong>Microelectronics Science and Engineering</strong> at the{" "}
-              <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology (SUSTech)</a>,
+              <a href="https://www.sustech.edu.cn/en/" target="_blank" rel="noreferrer">Southern University of Science and Technology (SUSTech)</a>,
               with a GPA of <strong>3.89/4.00</strong> (ranked 5th out of 151).
             </p>
             <p>
-              I am a research assistant at <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a>,
-              where I work with <a href="https://www.cse.cuhk.edu.hk/~jcheng/">Prof. James Cheng</a> on when robots should hand control back to a vision-language-action policy.
-              I am also an algorithm intern at <a href="https://knowinai.com/">KNOWIN AI</a>, working closely with Dr. Ruize Gao on skill-based grasp planning.
+              I am a research assistant at <a href="https://www.cuhk.edu.hk/" target="_blank" rel="noreferrer">The Chinese University of Hong Kong</a>,
+              where I work with <a href="https://www.cse.cuhk.edu.hk/~jcheng/" target="_blank" rel="noreferrer">Prof. James Cheng</a> on when robots should hand control back to a vision-language-action policy.
+              I am also an algorithm intern at <a href="https://knowinai.com/" target="_blank" rel="noreferrer">KNOWIN AI</a>, working closely with <a href="https://sjtubrian.github.io/index.html" target="_blank" rel="noreferrer">Dr. Ruize Gao</a> on skill-based grasp planning.
             </p>
             <p>
               My research interests span <strong>embodied AI</strong> for robot learning and manipulation

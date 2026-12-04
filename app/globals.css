@@ -311,6 +311,11 @@ svg {
   margin: 0 0 13px;
 }
 
+.about-section a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
 .about-section strong {
   color: var(--heading);
   font-weight: 900;
