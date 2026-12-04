@@ -240,6 +240,7 @@ svg {
 
 .profile-links a,
 .profile-links button,
+.profile-placeholder,
 .profile-location {
   display: flex;
   width: 100%;
@@ -1344,6 +1345,7 @@ footer {
 
   .profile-links a,
   .profile-links button,
+  .profile-placeholder,
   .profile-location {
     width: auto;
   }

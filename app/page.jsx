@@ -46,12 +46,17 @@ export default function Home() {
         <aside className="profile-sidebar">
           <div className="profile-heading">
             <h1>Jianghan Wang</h1>
-            <p>Southern University of Science and Technology</p>
           </div>
-          <p className="profile-bio">Microelectronics Science and Engineering</p>
+          <p className="profile-bio">SUSTech undergraduate · KNOWIN AI intern</p>
           <ul className="profile-links">
             <li className="profile-location">Shenzhen, China</li>
             <li><a href="mailto:felixwang1102@163.com">felixwang1102@163.com</a></li>
+            <li>
+              <a href="https://github.com/H1102-jh" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li className="profile-placeholder">Google Scholar</li>
           </ul>
         </aside>
         <article className="content-column">
