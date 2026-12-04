@@ -90,7 +90,11 @@ export default function Home() {
           <section className="content-section" id="industry">
             <h2>Internship Experience</h2>
             <div className="section-card">
-              <Entry {...internship}>{internship.summary}</Entry>
+              <Entry {...internship}>
+                {internship.summary} I co-authored{" "}
+                <a href="https://zenodo.org/records/24534276">From Visual Answers to Executable Actions: A Survey of VLM Grounding Interfaces</a>,
+                a preprint on how robots turn visual predictions into actions and update their targets as a scene changes.
+              </Entry>
             </div>
           </section>
           <section className="content-section" id="awards">
