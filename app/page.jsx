@@ -63,11 +63,18 @@ export default function Home() {
           <section className="content-section" id="publications">
             <h2>Publications</h2>
             {papers.map(paper => (
-              <article className="publication-card publication-card-text-only" key={paper.title}>
+              <article className="publication-card" key={paper.title}>
+                <a className="publication-image" href={paper.url} target="_blank" rel="noreferrer">
+                  <img src={paper.preview} alt={`First page of ${paper.title}`} loading="lazy" />
+                </a>
                 <div>
                   <span className="venue">{paper.status}</span>
                   <h3><a href={paper.url} target="_blank" rel="noreferrer">{paper.title}</a></h3>
-                  <p className="authors">{paper.authors}</p>
+                  <p className="authors">
+                    {paper.authors.split(/(\bJianghan Wang\b)/).map((part, index) =>
+                      part === "Jianghan Wang" ? <strong key={index}>{part}</strong> : part
+                    )}
+                  </p>
                   <a className="paper-link" href={paper.url} target="_blank" rel="noreferrer">
                     {paper.source} <span aria-hidden="true">↗</span>
                   </a>
