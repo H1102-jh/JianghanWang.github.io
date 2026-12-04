@@ -84,8 +84,8 @@ export default function Home() {
                 <h3>Football Player</h3>
                 <ul>
                   <li>Captain of the SUSTech and Zhicheng College teams</li>
-                  <li>No. 41 · Centre-back and right-back</li>
-                  <li>47 appearances and 7 goals across both teams</li>
+                  <li>Centre-back and right-back</li>
+                  <li>47 appearances and 7 titles across both teams</li>
                 </ul>
               </article>
             </div>
