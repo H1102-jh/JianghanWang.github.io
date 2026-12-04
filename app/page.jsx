@@ -63,9 +63,9 @@ export default function Home() {
               with a GPA of <strong>3.89/4.00</strong> (rank: 5/151).
             </p>
             <p>
-              I am a research assistant at <a href="https://www.cuhk.edu.hk/" target="_blank" rel="noreferrer">The Chinese University of Hong Kong (CUHK)</a>,
+              I am currently an algorithm intern at <a href="https://knowinai.com/" target="_blank" rel="noreferrer">KNOWIN AI</a>, where I work with <a href="https://sjtubrian.github.io/index.html" target="_blank" rel="noreferrer">Dr. Ruize Gao</a> on skill-based grasp planning for robotic manipulation.
+              I am also a research assistant at <a href="https://www.cuhk.edu.hk/" target="_blank" rel="noreferrer">The Chinese University of Hong Kong (CUHK)</a>,
               where I work with <a href="https://www.cse.cuhk.edu.hk/~jcheng/" target="_blank" rel="noreferrer">Prof. James Cheng</a> on the efficient execution of vision-language-action (VLA) policies.
-              I am also an algorithm intern at <a href="https://knowinai.com/" target="_blank" rel="noreferrer">KNOWIN AI</a>, where I work with <a href="https://sjtubrian.github.io/index.html" target="_blank" rel="noreferrer">Dr. Ruize Gao</a> on skill-based grasp planning for robotic manipulation.
               Previously, I worked with <a href="https://www.sustech.edu.cn/en/faculties/liuxiaoguang.html" target="_blank" rel="noreferrer">Prof. Xiaoguang Liu</a> at <a href="https://www.sustech.edu.cn/en/" target="_blank" rel="noreferrer">SUSTech</a> on SPICE netlist analysis and automated analog and RF circuit design.
             </p>
             <p>
@@ -75,8 +75,8 @@ export default function Home() {
               <article className="overview-card">
                 <h3>AI Researcher</h3>
                 <ul>
-                  <li>Efficient execution of vision-language-action policies</li>
-                  <li>Skill-based grasp planning for robotic manipulation</li>
+                  <li>Embodied AI and robot learning</li>
+                  <li>Efficient VLA policy execution and skill-based grasp planning</li>
                   <li>AI-assisted analog and RF circuit design</li>
                 </ul>
               </article>
