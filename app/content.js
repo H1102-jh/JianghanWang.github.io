@@ -1,3 +1,33 @@
+export const logos = {
+  sustech: "./assets/institutions/sustech.png",
+  cuhk: "./assets/institutions/cuhk-cse.png",
+  knowin: "./assets/institutions/knowin.svg",
+  zhicheng: "./assets/football/zhicheng.jpg",
+};
+
+// Replace the sample teams and fill in your own details. Empty fields stay hidden.
+export const football = {
+  note: "Sample teams · personal details to follow",
+  teams: [
+    {
+      name: "SUSTech University Football Team",
+      logo: logos.sustech,
+      role: "",
+      number: "",
+      summary: "",
+      honors: [],
+    },
+    {
+      name: "Zhicheng College Football Team",
+      logo: logos.zhicheng,
+      role: "",
+      number: "",
+      summary: "",
+      honors: [],
+    },
+  ],
+};
+
 export const papers = [
   {
     title: "GLARE: Generalizable Large-scale Analog Sizing via Reinforcement Learning with Covariance-Guided Exploration",
@@ -41,18 +71,21 @@ export const research = [
   {
     date: "Jul. 2026 – present",
     title: "Autonomous execution and policy handoffs in embodied agents",
+    logo: logos.cuhk,
     role: "Research Assistant · The Chinese University of Hong Kong · Prof. James Cheng",
     summary: "I led the development of a selector that determines when a robot should act autonomously and when it should hand control back to a vision-language-action policy. In replay experiments on 40 held-out trajectories across 20 RoboTwin 2.0 tasks, the method yielded estimated time savings of 30.79% on average across tasks.",
   },
   {
     date: "Jan. – Jul. 2026",
     title: "Language models for SPICE netlists and RF circuit design",
+    logo: logos.sustech,
     role: "Research Assistant · SUSTech · Prof. Xiaoguang Liu",
     summary: "I helped evaluate six language models on SPICE netlist edits for NetlistBench. For StageLink, I benchmarked searches for amplifier matching networks across three frequency bands.",
   },
   {
     date: "Nov. 2025 – Jan. 2026",
     title: "Reinforcement learning for analog circuit sizing",
+    logo: logos.sustech,
     role: "Project Contributor · Prof. Junmin Jiang (SUSTech) and Prof. Wei Zhang (HKUST)",
     summary: "I set up optimization baselines for GLARE and compared convergence over five random seeds using Cadence Spectre. The evaluation covered two low-dropout regulators and a comparator with 69 to 149 design parameters.",
   },

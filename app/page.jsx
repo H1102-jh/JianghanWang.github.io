@@ -1,4 +1,4 @@
-import { papers, research } from "./content";
+import { football, logos, papers, research } from "./content";
 
 const sections = [
   ["publications", "Papers"],
@@ -7,11 +7,13 @@ const sections = [
   ["industry", "Internship"],
   ["projects", "Projects"],
   ["awards", "Awards"],
+  ["football", "Football"],
 ];
 
-function Entry({ date, title, role, children }) {
+function Entry({ date, title, role, logo, children }) {
   return (
-    <article className="timeline-row cv-row">
+    <article className={logo ? "timeline-row" : "timeline-row cv-row"}>
+      {logo && <div className="institution-logo"><img src={logo} alt="" loading="lazy" /></div>}
       <div className="timeline-date">{date}</div>
       <div className="timeline-content">
         <h3>{title}</h3>
@@ -68,7 +70,7 @@ export default function Home() {
           <section className="content-section" id="education">
             <h2>Education</h2>
             <div className="section-card">
-              <Entry date="Aug. 2023 – Jun. 2027 (expected)" title="Southern University of Science and Technology" role="B.Eng. in Microelectronics Science and Engineering">
+              <Entry logo={logos.sustech} date="Aug. 2023 – Jun. 2027 (expected)" title="Southern University of Science and Technology" role="B.Eng. in Microelectronics Science and Engineering">
                 Coursework includes analog and digital IC design, VLSI technology, semiconductor device physics, and IC layout design.
               </Entry>
             </div>
@@ -82,7 +84,7 @@ export default function Home() {
           <section className="content-section" id="industry">
             <h2>Internship</h2>
             <div className="section-card">
-              <Entry date="May 2026 – present" title="Shenzhen Knowin Intelligence Co., Ltd." role="Artificial Intelligence Researcher (Algorithm Intern)">
+              <Entry logo={logos.knowin} date="May 2026 – present" title="Shenzhen Knowin Intelligence Co., Ltd." role="Artificial Intelligence Researcher (Algorithm Intern)">
                 I developed methods for generating grasps that cover more executable robot configurations and for planning temporary moves during object rearrangement. I also tested grasping and placement on physical robots and investigated how answer choices affect spatial reasoning in vision-language models.
               </Entry>
             </div>
@@ -104,6 +106,28 @@ export default function Home() {
               <Entry date="2024, 2026" title="First-Class Scholarship" role="SUSTech" />
               <Entry date="2025" title="Second-Class Scholarship" role="SUSTech" />
               <Entry date="2024, 2025, 2026" title="Outstanding Student" role="SUSTech" />
+            </div>
+          </section>
+          <section className="content-section" id="football">
+            <div className="section-title-row football-title-row">
+              <h2>Football</h2>
+              {football.note && <p className="section-title-note">{football.note}</p>}
+            </div>
+            <div className="football-grid">
+              {football.teams.map(team => (
+                <article className="team-card" key={team.name}>
+                  <div className="team-card-content">
+                    <h3>{team.name}</h3>
+                    {team.role && <p className="team-role">{team.role}</p>}
+                    {team.summary && <p className="team-summary">{team.summary}</p>}
+                    {team.honors.length > 0 && <ul>{team.honors.map(honor => <li key={honor}>{honor}</li>)}</ul>}
+                  </div>
+                  <div className="team-identity">
+                    {team.logo && <div className="team-logo"><img src={team.logo} alt="" loading="lazy" /></div>}
+                    {team.number && <span className="shirt-number">No. {team.number}</span>}
+                  </div>
+                </article>
+              ))}
             </div>
           </section>
         </article>
