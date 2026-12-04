@@ -43,6 +43,8 @@ export const football = {
   ],
 };
 
+const netlistBenchUrl = "https://arxiv.org/abs/2608.12197";
+
 export const papers = [
   {
     title: "From Visual Answers to Executable Actions: A Survey of VLM Grounding Interfaces",
@@ -61,7 +63,7 @@ export const papers = [
     preview: "./assets/papers/netlistbench-figure-1.png",
     previewType: "figure",
     previewAlt: "NetlistBench Figure 1: SPICE netlists as a shared representation across LLM-based circuit design workflows",
-    url: "https://arxiv.org/abs/2608.12197",
+    url: netlistBenchUrl,
   },
 ];
 
@@ -80,7 +82,13 @@ export const research = [
     logos: [logos.sustech],
     detailLink: { name: "Prof. Xiaoguang Liu", url: "https://www.sustech.edu.cn/en/faculties/liuxiaoguang.html" },
     role: "Research Assistant · School of Microelectronics",
-    summary: "Working under the supervision of Prof. Xiaoguang Liu on language models for SPICE netlist editing and RF amplifier design. For NetlistBench (accepted at MLCAD 2026), I helped benchmark six models on 1,542 netlist edits. For StageLink (submitted to ISCAS 2027), I evaluated interstage matching networks across three frequency bands.",
+    summary: (
+      <>
+        Working under the supervision of Prof. Xiaoguang Liu on language models for SPICE netlist editing and RF amplifier design.
+        {" "}For <a href={netlistBenchUrl} target="_blank" rel="noreferrer">NetlistBench</a> (accepted at MLCAD 2026), I helped benchmark six models on 1,542 netlist edits.
+        {" "}For StageLink (submitted to ISCAS 2027), I evaluated interstage matching networks across three frequency bands.
+      </>
+    ),
   },
   {
     date: "Nov. 2025 – Jan. 2026",
