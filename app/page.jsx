@@ -65,7 +65,7 @@ export default function Home() {
             <p>
               I am <strong>Jianghan Wang (汪江瀚)</strong>, an undergraduate majoring in Microelectronics Science and Engineering at the{" "}
               <a href="https://www.sustech.edu.cn/en/" target="_blank" rel="noreferrer">Southern University of Science and Technology (SUSTech)</a>,
-              with a GPA of <strong>3.89/4.00</strong> (rank: 5/151).
+              with a GPA of <strong>3.89/4.00 (rank: 5/151)</strong>.
             </p>
             <p>
               I am currently an algorithm intern at <a href="https://knowinai.com/" target="_blank" rel="noreferrer">KNOWIN AI</a>, where I work with <a href="https://sjtubrian.github.io/index.html" target="_blank" rel="noreferrer">Dr. Ruize Gao</a> on skill-based grasp planning for robotic manipulation.
