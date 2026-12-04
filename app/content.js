@@ -12,7 +12,7 @@ export const football = {
       logo: logos.sustech,
       role: "Captain · Centre-back / Right-back",
       number: "41",
-      summary: "25 appearances across the competitions listed",
+      summary: "25 appearances · 3 goals",
       honors: [
         "2023 Shenzhen City Tournament — Champion · 3 appearances",
         "2023 Governor's Cup — Round of 16 · 4 appearances",
@@ -29,12 +29,12 @@ export const football = {
       logo: logos.zhicheng,
       role: "Captain · Centre-back",
       number: "41",
-      summary: "22 appearances · 3 goals · 2 draws",
+      summary: "22 appearances · 3 goals · 20 wins · 2 draws",
       honors: [
         "2023 Freshman Cup — Champion · 4 appearances · 1 goal",
         "2024 College Cup — Champion · 4 appearances · 1 goal",
-        "2025 College Cup — Champion · 4 appearances · Player of the Tournament",
         "2025 Freshman Cup — Runner-up · 3 appearances",
+        "2025 College Cup — Champion · 4 appearances · Most Valuable Player",
         "2026 College Cup — Champion · 4 appearances",
         "2026 Freshman Cup — Champion · 3 appearances · 1 goal",
       ],
