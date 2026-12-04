@@ -71,6 +71,24 @@ export default function Home() {
             <p>
               My research interests include <strong>embodied AI and robot learning</strong>. I am also interested in how circuit knowledge can guide <strong>AI-assisted analog circuit design</strong>.
             </p>
+            <div className="overview-grid">
+              <article className="overview-card">
+                <h3>AI Researcher</h3>
+                <ul>
+                  <li>Efficient execution of vision-language-action policies</li>
+                  <li>Skill-based grasp planning for robotic manipulation</li>
+                  <li>AI-assisted analog and RF circuit design</li>
+                </ul>
+              </article>
+              <article className="overview-card">
+                <h3>Football Player</h3>
+                <ul>
+                  <li>Captain of the SUSTech and Zhicheng College teams</li>
+                  <li>No. 41 · Centre-back and right-back</li>
+                  <li>47 appearances and 7 goals across both teams</li>
+                </ul>
+              </article>
+            </div>
           </section>
           <section className="content-section" id="publications">
             <h2>Publications</h2>
